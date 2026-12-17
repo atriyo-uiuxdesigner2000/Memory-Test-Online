@@ -1,0 +1,6 @@
+{
+  "name": "NeuroBench",
+  "description": "A calm, distraction-free, 100% client-side cognitive, memory, and reaction time testing suite with high-precision timing and local progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
